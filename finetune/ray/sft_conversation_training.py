@@ -129,12 +129,6 @@ def collate_func(batch, tokenizer, block_size, device):
     out_batch = tree_map(lambda x: x.to(device), out_batch)
     return out_batch
 
-def print_to_verify_lables(tokenizer, input_ids, labels):
-    for i, sequence in enumerate(input_ids):
-        # decode to verify
-        for j, (input_id, label) in enumerate(zip(input_ids[i], labels[i])):
-            print(f"Token {j}: {tokenizer.decode(input_id)} | Label: {label}")
-
 # --- Training Function ---
 
 def train_func(config: dict):
