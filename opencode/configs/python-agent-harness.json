@@ -23,8 +23,7 @@
       "supports_image_input": true
     },
     "deepseek-ai/DeepSeek-V4-Pro-0813": {
-      "model": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "reasoning_effort": "max"
+      "model": "deepseek-ai/DeepSeek-V4-Pro-0813"
     },
     "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
       "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
